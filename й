@@ -2,3 +2,9 @@ mkdir -p ~/.ssh && chmod 700 ~/.ssh
 echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN5cmz3mA5p7+LSjuRiuBiL+ofu76Kqng+dqcr3NqTtO nex-agent-win' >> ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
 sw_vers -productVersion && uname -m
+
+
+
+
+whoami
+cat ~/.ssh/authorized_keys 2>/dev/null | tail -3
