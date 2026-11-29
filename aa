@@ -1,0 +1,639 @@
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794256831811
+BOOT rust_storage_key_ready boot_ms=1.4 wall_ms=1794256831811
+BOOT rust_browser_state_ready boot_ms=2.8 wall_ms=1794256831811
+BOOT rust_friends_loaded boot_ms=3.1 wall_ms=1794256831811
+BOOT rust_messages_loaded boot_ms=3.4 wall_ms=1794256831811
+BOOT rust_groups_loaded boot_ms=3.7 wall_ms=1794256831811
+BOOT rust_pending_loaded boot_ms=3.9 wall_ms=1794256831811
+BOOT rust_local_state_ready boot_ms=4.1 wall_ms=1794256831811
+BOOT rust_net_started boot_ms=4.9 wall_ms=1794256831811BOOT first_net_status state=1 boot_ms=4.9 wall_ms=1794256831811
+
+BOOT rust_webview2_ready boot_ms=5.5 wall_ms=1794256831811
+BOOT rust_setup_done boot_ms=5.8 wall_ms=1794256831811
+BOOT rust_ws_open boot_ms=5.9 wall_ms=1794256831811
+BOOTJS html_start rel_ms=20.8 boot_ms=26.0 perf_ms=28.7 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=23.0 boot_ms=27.1 perf_ms=30.9 
+BOOT rust_p2p_ready boot_ms=35.7 wall_ms=1794256831811
+BOOTJS window_load rel_ms=85.5 boot_ms=85.9 perf_ms=93.4 
+BOOTJS svelte_messenger_mount rel_ms=94.9 boot_ms=95.3 perf_ms=102.8 
+BOOTJS nex_dialog_scripts_done rel_ms=125.4 boot_ms=125.7 perf_ms=133.3 n=1
+BOOTJS chat_cache_applied rel_ms=136.9 boot_ms=139.2 perf_ms=144.8 n=0 raw=0 real=true
+BOOTJS restore_done rel_ms=147.3 boot_ms=147.7 perf_ms=155.2 restored=true
+BOOTJS core_scripts_done rel_ms=171.8 boot_ms=172.2 perf_ms=179.7 n=35
+BOOTJS ui_render_done rel_ms=177.9 boot_ms=179.5 perf_ms=185.8 
+BOOTJS skeleton_hidden rel_ms=178.2 boot_ms=180.0 perf_ms=186.1 first_frame
+BOOTJS paint_first-paint rel_ms=172.1 boot_ms=181.1 perf_ms=180.0 start=180.0
+BOOTJS paint_first-contentful-paint rel_ms=172.1 boot_ms=181.6 perf_ms=180.0 start=180.0
+BOOTJS ui_first_frame rel_ms=181.3 boot_ms=181.9 perf_ms=189.2 engine=real
+BOOTJS deferred_scripts_done rel_ms=194.6 boot_ms=198.1 perf_ms=202.5 n=2
+BOOTJS auth_config rel_ms=205.7 boot_ms=206.6 perf_ms=213.6 has_invite=true uid=1881414276888920066 state=2
+BOOTJS real_mode_data rel_ms=398.2 boot_ms=399.0 perf_ms=406.1 chats=1
+BOOTJS real_mode_data rel_ms=2195.5 boot_ms=2196.1 perf_ms=2203.4 chats=1
+BOOTJS real_mode_data rel_ms=4195.6 boot_ms=4196.1 perf_ms=4203.5 chats=1
+BOOTJS real_mode_data rel_ms=6207.0 boot_ms=6209.0 perf_ms=6214.9 chats=1
+BOOTJS real_mode_data rel_ms=8194.3 boot_ms=8195.2 perf_ms=8202.2 chats=1
+BOOTJS real_mode_data rel_ms=10195.5 boot_ms=10196.0 perf_ms=10203.4 chats=1
+BOOTJS boot_watchdog_12s rel_ms=12024.6 boot_ms=12025.8 perf_ms=12032.5 
+BOOTJS real_mode_data rel_ms=12194.5 boot_ms=12195.1 perf_ms=12202.4 chats=1
+BOOTJS real_mode_data rel_ms=14197.0 boot_ms=14197.7 perf_ms=14204.9 chats=1
+BOOTJS real_mode_data rel_ms=16195.2 boot_ms=16196.1 perf_ms=16203.1 chats=1
+BOOTJS real_mode_data rel_ms=18194.6 boot_ms=18195.6 perf_ms=18202.5 chats=1
+BOOTJS real_mode_data rel_ms=20194.2 boot_ms=20194.8 perf_ms=20202.1 chats=1
+BOOTJS real_mode_data rel_ms=22195.1 boot_ms=22195.9 perf_ms=22203.0 chats=1
+BOOTJS real_mode_data rel_ms=24195.0 boot_ms=24196.1 perf_ms=24202.9 chats=1
+BOOTJS real_mode_data rel_ms=26195.9 boot_ms=26196.4 perf_ms=26203.8 chats=1
+BOOTJS real_mode_data rel_ms=28195.2 boot_ms=28195.9 perf_ms=28203.1 chats=1
+BOOTJS real_mode_data rel_ms=30195.1 boot_ms=30196.3 perf_ms=30203.0 chats=1
+BOOTJS real_mode_data rel_ms=32195.1 boot_ms=32195.8 perf_ms=32203.0 chats=1
+BOOTJS real_mode_data rel_ms=34195.1 boot_ms=34195.9 perf_ms=34203.0 chats=1
+BOOTJS real_mode_data rel_ms=36196.5 boot_ms=36198.1 perf_ms=36204.4 chats=1
+BOOTJS real_mode_data rel_ms=38203.5 boot_ms=38204.3 perf_ms=38211.4 chats=1
+BOOTJS real_mode_data rel_ms=40207.2 boot_ms=40207.9 perf_ms=40215.1 chats=1
+BOOTJS real_mode_data rel_ms=42204.3 boot_ms=42205.5 perf_ms=42212.2 chats=1
+BOOTJS real_mode_data rel_ms=44200.4 boot_ms=44201.1 perf_ms=44208.3 chats=1
+BOOTJS real_mode_data rel_ms=46207.3 boot_ms=46208.5 perf_ms=46215.2 chats=1
+BOOTJS real_mode_data rel_ms=48208.3 boot_ms=48209.5 perf_ms=48216.2 chats=1
+BOOTJS real_mode_data rel_ms=50198.2 boot_ms=50198.9 perf_ms=50206.1 chats=1
+BOOTJS real_mode_data rel_ms=52205.7 boot_ms=52206.6 perf_ms=52213.6 chats=1
+BOOTJS real_mode_data rel_ms=54205.8 boot_ms=54207.5 perf_ms=54213.7 chats=1
+BOOTJS real_mode_data rel_ms=56198.6 boot_ms=56199.2 perf_ms=56206.5 chats=1
+BOOTJS real_mode_data rel_ms=58195.0 boot_ms=58195.8 perf_ms=58202.9 chats=1
+BOOTJS real_mode_data rel_ms=60203.8 boot_ms=60205.3 perf_ms=60211.7 chats=1
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794257008825
+BOOT rust_storage_key_ready boot_ms=1.5 wall_ms=1794257008825
+BOOT rust_browser_state_ready boot_ms=3.1 wall_ms=1794257008825
+BOOT rust_friends_loaded boot_ms=3.5 wall_ms=1794257008825
+BOOT rust_messages_loaded boot_ms=4.1 wall_ms=1794257008825
+BOOT rust_groups_loaded boot_ms=5.0 wall_ms=1794257008825
+BOOT rust_pending_loaded boot_ms=5.3 wall_ms=1794257008825
+BOOT rust_local_state_ready boot_ms=5.5 wall_ms=1794257008825
+BOOT first_net_status state=1 boot_ms=6.4 wall_ms=1794257008825
+BOOT rust_net_started boot_ms=6.4 wall_ms=1794257008825
+BOOT rust_webview2_ready boot_ms=7.4 wall_ms=1794257008825
+BOOT rust_setup_done boot_ms=7.7 wall_ms=1794257008825
+BOOT rust_ws_open boot_ms=7.6 wall_ms=1794257008825
+BOOTJS html_start rel_ms=21.7 boot_ms=28.3 perf_ms=28.2 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=24.2 boot_ms=28.7 perf_ms=30.7 
+BOOT rust_p2p_ready boot_ms=52.0 wall_ms=1794257008825
+BOOTJS window_load rel_ms=96.3 boot_ms=96.8 perf_ms=102.8 
+BOOTJS svelte_messenger_mount rel_ms=107.6 boot_ms=108.2 perf_ms=114.1 
+BOOTJS nex_dialog_scripts_done rel_ms=143.3 boot_ms=143.8 perf_ms=149.8 n=1
+BOOTJS chat_cache_applied rel_ms=155.7 boot_ms=158.0 perf_ms=162.2 n=0 raw=0 real=true
+BOOTJS restore_done rel_ms=168.8 boot_ms=169.2 perf_ms=175.3 restored=true
+BOOTJS core_scripts_done rel_ms=192.9 boot_ms=193.3 perf_ms=199.4 n=35
+BOOTJS ui_render_done rel_ms=199.7 boot_ms=200.9 perf_ms=206.2 
+BOOTJS skeleton_hidden rel_ms=200.1 boot_ms=201.3 perf_ms=206.6 first_frame
+BOOTJS paint_first-paint rel_ms=189.5 boot_ms=202.6 perf_ms=196.0 start=196.0
+BOOTJS paint_first-contentful-paint rel_ms=189.5 boot_ms=203.1 perf_ms=196.0 start=196.0
+BOOTJS ui_first_frame rel_ms=204.7 boot_ms=205.5 perf_ms=211.2 engine=real
+BOOTJS deferred_scripts_done rel_ms=219.4 boot_ms=224.7 perf_ms=225.9 n=2
+BOOTJS auth_config rel_ms=227.2 boot_ms=228.7 perf_ms=233.7 has_invite=true uid=1881414276888920066 state=2
+BOOTJS real_mode_data rel_ms=421.5 boot_ms=422.0 perf_ms=428.0 chats=1
+BOOTJS real_mode_data rel_ms=487.9 boot_ms=488.7 perf_ms=494.4 chats=56
+BOOTJS first_real_chat_render rel_ms=548.6 boot_ms=549.3 perf_ms=555.1 ch=real-1881414194106990593
+BOOTJS history_loaded rel_ms=565.9 boot_ms=566.3 perf_ms=572.4 peer=1881414194106990593 n=0
+BOOTJS real_mode_data rel_ms=2220.7 boot_ms=2221.6 perf_ms=2227.2 chats=56
+BOOTJS real_mode_data rel_ms=3264.0 boot_ms=3264.7 perf_ms=3270.5 chats=56
+BOOTJS real_mode_data rel_ms=4218.7 boot_ms=4219.3 perf_ms=4225.2 chats=56
+BOOTJS real_mode_data rel_ms=6224.6 boot_ms=6226.1 perf_ms=6231.1 chats=56
+BOOTJS real_mode_data rel_ms=8220.6 boot_ms=8221.4 perf_ms=8227.1 chats=56
+BOOTJS real_mode_data rel_ms=8304.9 boot_ms=8305.4 perf_ms=8311.4 chats=56
+BOOTJS real_mode_data rel_ms=10218.8 boot_ms=10219.5 perf_ms=10225.3 chats=56
+BOOTJS boot_watchdog_12s rel_ms=12022.9 boot_ms=12024.3 perf_ms=12029.4 
+BOOTJS real_mode_data rel_ms=12219.3 boot_ms=12220.0 perf_ms=12225.8 chats=56
+BOOTJS real_mode_data rel_ms=14220.6 boot_ms=14221.4 perf_ms=14227.1 chats=56
+BOOTJS history_loaded rel_ms=14817.5 boot_ms=14817.8 perf_ms=14824.0 peer=1881036365111492617 n=0
+BOOTJS history_loaded rel_ms=15235.2 boot_ms=15235.5 perf_ms=15241.7 peer=1881036361696280584 n=0
+BOOTJS real_mode_data rel_ms=16218.9 boot_ms=16219.6 perf_ms=16225.4 chats=56
+BOOTJS real_mode_data rel_ms=18220.6 boot_ms=18221.8 perf_ms=18227.1 chats=56
+BOOTJS real_mode_data rel_ms=20220.9 boot_ms=20221.8 perf_ms=20227.4 chats=56
+BOOTJS real_mode_data rel_ms=22220.5 boot_ms=22221.3 perf_ms=22227.0 chats=56
+BOOTJS real_mode_data rel_ms=24220.6 boot_ms=24221.7 perf_ms=24227.1 chats=56
+BOOTJS real_mode_data rel_ms=26220.6 boot_ms=26221.2 perf_ms=26227.1 chats=56
+BOOTJS real_mode_data rel_ms=28218.3 boot_ms=28219.0 perf_ms=28224.8 chats=56
+BOOTJS real_mode_data rel_ms=30220.5 boot_ms=30221.6 perf_ms=30227.0 chats=56
+BOOTJS real_mode_data rel_ms=31872.3 boot_ms=31873.1 perf_ms=31878.8 chats=56
+BOOTJS real_mode_data rel_ms=32218.3 boot_ms=32219.0 perf_ms=32224.8 chats=56
+BOOTJS real_mode_data rel_ms=34218.6 boot_ms=34219.2 perf_ms=34225.1 chats=56
+BOOTJS real_mode_data rel_ms=36231.4 boot_ms=36232.6 perf_ms=36237.9 chats=56
+BOOTJS real_mode_data rel_ms=38231.2 boot_ms=38231.9 perf_ms=38237.7 chats=56
+BOOTJS real_mode_data rel_ms=40218.4 boot_ms=40219.2 perf_ms=40224.9 chats=56
+BOOTJS real_mode_data rel_ms=42218.5 boot_ms=42219.5 perf_ms=42225.0 chats=56
+BOOTJS real_mode_data rel_ms=44218.5 boot_ms=44219.1 perf_ms=44225.0 chats=56
+BOOTJS real_mode_data rel_ms=46218.3 boot_ms=46219.0 perf_ms=46224.8 chats=56
+BOOTJS real_mode_data rel_ms=48218.6 boot_ms=48219.8 perf_ms=48225.1 chats=56
+BOOTJS real_mode_data rel_ms=50218.6 boot_ms=50219.2 perf_ms=50225.1 chats=56
+BOOTJS real_mode_data rel_ms=52218.6 boot_ms=52219.3 perf_ms=52225.1 chats=56
+BOOTJS real_mode_data rel_ms=54228.4 boot_ms=54229.5 perf_ms=54234.9 chats=56
+BOOTJS real_mode_data rel_ms=56218.7 boot_ms=56219.3 perf_ms=56225.2 chats=56
+BOOTJS real_mode_data rel_ms=58219.2 boot_ms=58219.7 perf_ms=58225.7 chats=56
+BOOTJS real_mode_data rel_ms=60219.1 boot_ms=60220.5 perf_ms=60225.6 chats=56
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794260579542
+BOOT rust_storage_key_ready boot_ms=1.6 wall_ms=1794260579542
+BOOT rust_browser_state_ready boot_ms=3.1 wall_ms=1794260579542
+BOOT rust_friends_loaded boot_ms=3.6 wall_ms=1794260579542
+BOOT rust_messages_loaded boot_ms=3.8 wall_ms=1794260579542
+BOOT rust_groups_loaded boot_ms=4.4 wall_ms=1794260579542
+BOOT rust_pending_loaded boot_ms=4.6 wall_ms=1794260579542
+BOOT rust_local_state_ready boot_ms=4.9 wall_ms=1794260579542
+BOOT rust_net_started boot_ms=5.8 wall_ms=1794260579542
+BOOT first_net_status state=1 boot_ms=5.8 wall_ms=1794260579542
+BOOT rust_webview2_ready boot_ms=6.2 wall_ms=1794260579542
+BOOT rust_setup_done boot_ms=6.5 wall_ms=1794260579542
+BOOT rust_ws_open boot_ms=7.5 wall_ms=1794260579542
+BOOTJS html_start rel_ms=22.1 boot_ms=30.9 perf_ms=29.8 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=30.4 boot_ms=31.3 perf_ms=38.1 
+BOOTJS window_load rel_ms=35.4 boot_ms=36.0 perf_ms=43.1 
+BOOT rust_p2p_ready boot_ms=47.2 wall_ms=1794260579542
+BOOTJS svelte_messenger_mount rel_ms=113.4 boot_ms=114.0 perf_ms=121.1 
+BOOTJS nex_dialog_scripts_done rel_ms=153.9 boot_ms=154.5 perf_ms=161.6 n=1
+BOOTJS paint_first-paint rel_ms=128.3 boot_ms=162.4 perf_ms=136.0 start=136.0
+BOOTJS paint_first-contentful-paint rel_ms=128.3 boot_ms=164.6 perf_ms=136.0 start=136.0
+BOOTJS chat_cache_applied rel_ms=164.3 boot_ms=166.3 perf_ms=172.0 n=30 raw=30 real=true
+BOOTJS restore_done rel_ms=179.5 boot_ms=180.0 perf_ms=187.2 restored=true
+BOOTJS core_scripts_done rel_ms=199.0 boot_ms=199.4 perf_ms=206.7 n=36
+BOOTJS ui_render_done rel_ms=207.7 boot_ms=208.4 perf_ms=215.4 
+BOOTJS skeleton_hidden rel_ms=207.9 boot_ms=208.8 perf_ms=215.6 first_frame
+BOOTJS ui_first_frame rel_ms=211.4 boot_ms=212.3 perf_ms=219.1 engine=real
+BOOTJS deferred_scripts_done rel_ms=227.3 boot_ms=230.7 perf_ms=235.0 n=2
+BOOTJS auth_config rel_ms=235.8 boot_ms=236.9 perf_ms=243.5 has_invite=true uid=1881414276888920066 state=2
+BOOTJS real_mode_data rel_ms=431.4 boot_ms=431.8 perf_ms=439.1 chats=31
+BOOTJS real_mode_data rel_ms=503.2 boot_ms=504.0 perf_ms=510.9 chats=56
+BOOTJS real_mode_keep_cached rel_ms=554.4 boot_ms=555.6 perf_ms=562.1 ch=real-1881414194106990593
+BOOTJS history_loaded rel_ms=567.4 boot_ms=567.8 perf_ms=575.1 peer=1881414194106990593 n=3
+BOOTJS real_mode_data rel_ms=2237.0 boot_ms=2237.9 perf_ms=2244.7 chats=56
+BOOTJS real_mode_data rel_ms=3281.0 boot_ms=3281.7 perf_ms=3288.7 chats=56
+BOOTJS real_mode_data rel_ms=4239.3 boot_ms=4240.3 perf_ms=4247.0 chats=56
+BOOTJS real_mode_data rel_ms=6234.1 boot_ms=6235.5 perf_ms=6241.8 chats=56
+BOOTJS real_mode_data rel_ms=8239.2 boot_ms=8240.2 perf_ms=8246.9 chats=56
+BOOTJS real_mode_data rel_ms=8318.9 boot_ms=8319.5 perf_ms=8326.6 chats=56
+BOOTJS real_mode_data rel_ms=10238.9 boot_ms=10239.9 perf_ms=10246.6 chats=56
+BOOTJS boot_watchdog_12s rel_ms=12036.3 boot_ms=12037.5 perf_ms=12044.0 
+BOOTJS real_mode_data rel_ms=12237.1 boot_ms=12238.1 perf_ms=12244.8 chats=56
+BOOTJS real_mode_data rel_ms=14240.0 boot_ms=14241.0 perf_ms=14247.7 chats=56
+BOOTJS real_mode_data rel_ms=16236.9 boot_ms=16238.0 perf_ms=16244.6 chats=56
+BOOTJS real_mode_data rel_ms=18229.2 boot_ms=18230.4 perf_ms=18236.9 chats=56
+BOOTJS real_mode_data rel_ms=20230.8 boot_ms=20232.0 perf_ms=20238.5 chats=56
+BOOTJS real_mode_data rel_ms=22238.2 boot_ms=22239.2 perf_ms=22245.9 chats=56
+BOOTJS real_mode_data rel_ms=24239.2 boot_ms=24240.8 perf_ms=24246.9 chats=56
+BOOTJS real_mode_data rel_ms=26237.0 boot_ms=26237.8 perf_ms=26244.7 chats=56
+BOOTJS real_mode_data rel_ms=28229.2 boot_ms=28230.1 perf_ms=28236.9 chats=56
+BOOTJS real_mode_data rel_ms=30235.1 boot_ms=30236.5 perf_ms=30242.8 chats=56
+BOOTJS real_mode_data rel_ms=32238.1 boot_ms=32239.1 perf_ms=32245.8 chats=56
+BOOTJS real_mode_data rel_ms=34232.8 boot_ms=34233.8 perf_ms=34240.5 chats=56
+BOOTJS real_mode_data rel_ms=36228.3 boot_ms=36229.5 perf_ms=36236.0 chats=56
+BOOTJS real_mode_data rel_ms=38235.4 boot_ms=38236.4 perf_ms=38243.1 chats=56
+BOOTJS real_mode_data rel_ms=40230.2 boot_ms=40231.1 perf_ms=40237.9 chats=56
+BOOTJS real_mode_data rel_ms=42239.2 boot_ms=42240.8 perf_ms=42246.9 chats=56
+BOOTJS real_mode_data rel_ms=44227.1 boot_ms=44228.0 perf_ms=44234.8 chats=56
+BOOTJS real_mode_data rel_ms=46235.8 boot_ms=46236.9 perf_ms=46243.5 chats=56
+BOOTJS real_mode_data rel_ms=48229.1 boot_ms=48230.5 perf_ms=48236.8 chats=56
+BOOTJS real_mode_data rel_ms=50238.7 boot_ms=50239.7 perf_ms=50246.4 chats=56
+BOOTJS real_mode_data rel_ms=52232.9 boot_ms=52234.2 perf_ms=52240.6 chats=56
+BOOTJS real_mode_data rel_ms=54228.8 boot_ms=54230.1 perf_ms=54236.5 chats=56
+BOOTJS real_mode_data rel_ms=56228.1 boot_ms=56229.0 perf_ms=56235.8 chats=56
+BOOTJS real_mode_data rel_ms=58238.9 boot_ms=58240.0 perf_ms=58246.6 chats=56
+BOOTJS real_mode_data rel_ms=60235.8 boot_ms=60237.2 perf_ms=60243.5 chats=56
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794261792098
+BOOT rust_storage_key_ready boot_ms=1.8 wall_ms=1794261792098
+BOOT rust_browser_state_ready boot_ms=3.7 wall_ms=1794261792098
+BOOT rust_friends_loaded boot_ms=4.0 wall_ms=1794261792098
+BOOT rust_messages_loaded boot_ms=4.3 wall_ms=1794261792098
+BOOT rust_groups_loaded boot_ms=4.5 wall_ms=1794261792098
+BOOT rust_pending_loaded boot_ms=4.7 wall_ms=1794261792098
+BOOT rust_local_state_ready boot_ms=4.9 wall_ms=1794261792098
+BOOT rust_net_started boot_ms=5.6 wall_ms=1794261792098
+BOOT first_net_status state=1 boot_ms=5.6 wall_ms=1794261792098
+BOOT rust_webview2_ready boot_ms=6.4 wall_ms=1794261792098
+BOOT rust_setup_done boot_ms=6.6 wall_ms=1794261792098
+BOOT rust_ws_open boot_ms=8.1 wall_ms=1794261792098
+BOOTJS html_start rel_ms=37.9 boot_ms=44.2 perf_ms=45.8 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=41.9 boot_ms=44.6 perf_ms=49.8 
+BOOTJS window_load rel_ms=47.1 boot_ms=47.5 perf_ms=55.0 
+BOOT rust_p2p_ready boot_ms=53.0 wall_ms=1794261792098
+BOOTJS svelte_messenger_mount rel_ms=126.8 boot_ms=127.5 perf_ms=134.7 
+BOOTJS nex_dialog_scripts_done rel_ms=185.0 boot_ms=186.1 perf_ms=192.9 n=1
+BOOTJS chat_cache_applied rel_ms=195.4 boot_ms=199.1 perf_ms=203.3 n=30 raw=30 real=true
+BOOTJS restore_done rel_ms=207.6 boot_ms=208.3 perf_ms=215.5 restored=true
+BOOTJS core_scripts_done rel_ms=231.6 boot_ms=232.3 perf_ms=239.5 n=36
+BOOTJS ui_render_done rel_ms=244.5 boot_ms=245.1 perf_ms=252.4 
+BOOTJS skeleton_hidden rel_ms=244.8 boot_ms=245.8 perf_ms=252.7 first_frame
+BOOTJS paint_first-paint rel_ms=200.1 boot_ms=247.2 perf_ms=208.0 start=208.0
+BOOTJS paint_first-contentful-paint rel_ms=200.1 boot_ms=247.6 perf_ms=208.0 start=208.0
+BOOTJS ui_first_frame rel_ms=250.5 boot_ms=251.5 perf_ms=258.4 engine=real
+BOOTJS deferred_scripts_done rel_ms=265.6 boot_ms=272.2 perf_ms=273.5 n=2
+BOOTJS auth_config rel_ms=275.6 boot_ms=277.1 perf_ms=283.5 has_invite=true uid=1881414276888920066 state=2
+BOOTJS real_mode_data rel_ms=468.7 boot_ms=469.2 perf_ms=476.6 chats=31
+BOOTJS real_mode_data rel_ms=553.8 boot_ms=554.6 perf_ms=561.7 chats=56
+BOOTJS real_mode_keep_cached rel_ms=619.4 boot_ms=620.3 perf_ms=627.3 ch=real-1881032803878961154
+BOOTJS history_loaded rel_ms=634.3 boot_ms=634.7 perf_ms=642.2 peer=1881032803878961154 n=0
+BOOTJS real_mode_data rel_ms=2264.8 boot_ms=2265.8 perf_ms=2272.7 chats=56
+BOOTJS real_mode_data rel_ms=3307.6 boot_ms=3308.3 perf_ms=3315.5 chats=56
+BOOTJS real_mode_data rel_ms=4264.7 boot_ms=4265.6 perf_ms=4272.6 chats=56
+BOOTJS real_mode_data rel_ms=6264.7 boot_ms=6266.0 perf_ms=6272.6 chats=56
+BOOTJS real_mode_data rel_ms=8264.7 boot_ms=8265.6 perf_ms=8272.6 chats=56
+BOOTJS real_mode_data rel_ms=8350.9 boot_ms=8351.6 perf_ms=8358.8 chats=56
+BOOTJS real_mode_data rel_ms=10267.5 boot_ms=10268.6 perf_ms=10275.4 chats=56
+BOOTJS boot_watchdog_12s rel_ms=12042.2 boot_ms=12043.6 perf_ms=12050.1 
+BOOTJS real_mode_data rel_ms=12275.1 boot_ms=12275.9 perf_ms=12283.0 chats=56
+BOOTJS real_mode_data rel_ms=14270.8 boot_ms=14271.7 perf_ms=14278.7 chats=56
+BOOTJS real_mode_data rel_ms=16266.7 boot_ms=16267.8 perf_ms=16274.6 chats=56
+BOOTJS real_mode_data rel_ms=18275.7 boot_ms=18277.2 perf_ms=18283.6 chats=56
+BOOTJS real_mode_data rel_ms=20276.4 boot_ms=20277.7 perf_ms=20284.3 chats=56
+BOOTJS real_mode_data rel_ms=22269.0 boot_ms=22270.0 perf_ms=22276.9 chats=56
+BOOTJS real_mode_data rel_ms=24272.4 boot_ms=24273.8 perf_ms=24280.3 chats=56
+BOOTJS real_mode_data rel_ms=26275.9 boot_ms=26277.0 perf_ms=26283.8 chats=56
+BOOTJS real_mode_data rel_ms=28275.7 boot_ms=28276.8 perf_ms=28283.6 chats=56
+BOOTJS real_mode_data rel_ms=30273.9 boot_ms=30275.4 perf_ms=30281.8 chats=56
+BOOTJS real_mode_data rel_ms=32272.3 boot_ms=32273.5 perf_ms=32280.2 chats=56
+BOOTJS real_mode_data rel_ms=34277.1 boot_ms=34278.0 perf_ms=34285.0 chats=56
+BOOTJS real_mode_data rel_ms=36275.9 boot_ms=36277.6 perf_ms=36283.8 chats=56
+BOOTJS real_mode_data rel_ms=38269.9 boot_ms=38270.9 perf_ms=38277.8 chats=56
+BOOTJS real_mode_data rel_ms=40276.3 boot_ms=40277.3 perf_ms=40284.2 chats=56
+BOOTJS real_mode_data rel_ms=42279.9 boot_ms=42281.3 perf_ms=42287.8 chats=56
+BOOTJS real_mode_data rel_ms=44268.8 boot_ms=44269.9 perf_ms=44276.7 chats=56
+BOOTJS real_mode_data rel_ms=46272.8 boot_ms=46273.8 perf_ms=46280.7 chats=56
+BOOTJS real_mode_data rel_ms=48270.3 boot_ms=48271.9 perf_ms=48278.2 chats=56
+BOOTJS real_mode_data rel_ms=50274.8 boot_ms=50275.7 perf_ms=50282.7 chats=56
+BOOTJS real_mode_data rel_ms=52268.8 boot_ms=52270.1 perf_ms=52276.7 chats=56
+BOOTJS real_mode_data rel_ms=54268.7 boot_ms=54270.1 perf_ms=54276.6 chats=56
+BOOTJS real_mode_data rel_ms=56274.2 boot_ms=56275.1 perf_ms=56282.1 chats=56
+BOOTJS real_mode_data rel_ms=58273.6 boot_ms=58274.5 perf_ms=58281.5 chats=56
+BOOTJS real_mode_data rel_ms=60278.7 boot_ms=60280.4 perf_ms=60286.6 chats=56
+BOOTJS history_loaded rel_ms=140658.0 boot_ms=140658.9 perf_ms=140665.9 peer=1881414194106990593 n=3
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794262502637
+BOOT rust_storage_key_ready boot_ms=2.1 wall_ms=1794262502637
+BOOT rust_browser_state_ready boot_ms=3.6 wall_ms=1794262502637
+BOOT rust_friends_loaded boot_ms=4.0 wall_ms=1794262502637
+BOOT rust_messages_loaded boot_ms=4.6 wall_ms=1794262502637
+BOOT rust_groups_loaded boot_ms=5.1 wall_ms=1794262502637
+BOOT rust_pending_loaded boot_ms=5.5 wall_ms=1794262502637
+BOOT rust_local_state_ready boot_ms=5.8 wall_ms=1794262502637
+BOOT rust_net_started boot_ms=6.5 wall_ms=1794262502637BOOT first_net_status state=1 boot_ms=6.6 wall_ms=1794262502637
+
+BOOT rust_webview2_ready boot_ms=7.7 wall_ms=1794262502637
+BOOT rust_setup_done boot_ms=8.0 wall_ms=1794262502637
+BOOT rust_ws_open boot_ms=9.5 wall_ms=1794262502637
+BOOTJS html_start rel_ms=33.4 boot_ms=46.8 perf_ms=50.2 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=36.6 boot_ms=47.4 perf_ms=53.4 
+BOOT rust_p2p_ready boot_ms=86.5 wall_ms=1794262502637
+BOOTJS window_load rel_ms=118.1 boot_ms=118.8 perf_ms=134.9 
+BOOTJS svelte_messenger_mount rel_ms=130.0 boot_ms=130.8 perf_ms=146.8 
+BOOTJS nex_dialog_scripts_done rel_ms=165.9 boot_ms=167.6 perf_ms=182.7 n=1
+BOOTJS chat_cache_applied rel_ms=185.5 boot_ms=186.7 perf_ms=202.3 n=30 raw=30 real=true
+BOOTJS restore_done rel_ms=193.1 boot_ms=194.2 perf_ms=209.9 restored=true
+BOOTJS core_scripts_done rel_ms=220.6 boot_ms=224.4 perf_ms=237.4 n=36
+BOOTJS ui_render_done rel_ms=235.6 boot_ms=236.7 perf_ms=252.4 
+BOOTJS skeleton_hidden rel_ms=236.0 boot_ms=237.3 perf_ms=252.8 first_frame
+BOOTJS paint_first-paint rel_ms=239.2 boot_ms=243.2 perf_ms=256.0 start=256.0
+BOOTJS paint_first-contentful-paint rel_ms=239.2 boot_ms=243.5 perf_ms=256.0 start=256.0
+BOOTJS ui_first_frame rel_ms=262.0 boot_ms=263.1 perf_ms=278.8 engine=real
+BOOTJS deferred_scripts_done rel_ms=277.5 boot_ms=282.5 perf_ms=294.3 n=2
+BOOTJS auth_config rel_ms=288.2 boot_ms=288.9 perf_ms=305.0 has_invite=true uid=1881414276888920066 state=2
+BOOTJS real_mode_data rel_ms=481.0 boot_ms=481.7 perf_ms=497.8 chats=31
+BOOTJS real_mode_data rel_ms=545.1 boot_ms=546.1 perf_ms=561.9 chats=56
+BOOTJS real_mode_keep_cached rel_ms=591.7 boot_ms=592.6 perf_ms=608.5 ch=real-1881036041402449925
+BOOTJS history_loaded rel_ms=603.6 boot_ms=603.9 perf_ms=620.4 peer=1881036041402449925 n=0
+BOOTJS real_mode_data rel_ms=2278.0 boot_ms=2279.0 perf_ms=2294.8 chats=56
+BOOTJS real_mode_data rel_ms=3320.8 boot_ms=3321.5 perf_ms=3337.6 chats=56
+BOOTJS real_mode_data rel_ms=4278.1 boot_ms=4279.0 perf_ms=4294.9 chats=56
+BOOTJS real_mode_data rel_ms=6278.0 boot_ms=6279.4 perf_ms=6294.8 chats=56
+BOOTJS real_mode_data rel_ms=8278.0 boot_ms=8279.1 perf_ms=8294.8 chats=56
+BOOTJS real_mode_data rel_ms=8365.1 boot_ms=8365.8 perf_ms=8381.9 chats=56
+BOOTJS real_mode_data rel_ms=10278.0 boot_ms=10279.0 perf_ms=10294.8 chats=56
+BOOTJS boot_watchdog_12s rel_ms=12035.2 boot_ms=12036.6 perf_ms=12052.0 
+BOOTJS real_mode_data rel_ms=12277.9 boot_ms=12278.8 perf_ms=12294.7 chats=56
+BOOTJS real_mode_data rel_ms=14278.0 boot_ms=14278.9 perf_ms=14294.8 chats=56
+BOOTJS real_mode_data rel_ms=16278.0 boot_ms=16279.2 perf_ms=16294.8 chats=56
+BOOTJS real_mode_data rel_ms=18278.0 boot_ms=18279.6 perf_ms=18294.8 chats=56
+BOOTJS real_mode_data rel_ms=20278.0 boot_ms=20279.0 perf_ms=20294.8 chats=56
+BOOTJS real_mode_data rel_ms=22278.0 boot_ms=22279.0 perf_ms=22294.8 chats=56
+BOOTJS real_mode_data rel_ms=24278.0 boot_ms=24279.4 perf_ms=24294.8 chats=56
+BOOTJS real_mode_data rel_ms=26277.9 boot_ms=26279.1 perf_ms=26294.7 chats=56
+BOOTJS real_mode_data rel_ms=28277.9 boot_ms=28278.9 perf_ms=28294.7 chats=56
+BOOTJS real_mode_data rel_ms=30277.9 boot_ms=30279.3 perf_ms=30294.7 chats=56
+BOOTJS real_mode_data rel_ms=32277.7 boot_ms=32278.8 perf_ms=32294.5 chats=56
+BOOTJS real_mode_data rel_ms=34278.0 boot_ms=34279.0 perf_ms=34294.8 chats=56
+BOOTJS real_mode_data rel_ms=36277.9 boot_ms=36279.4 perf_ms=36294.7 chats=56
+BOOTJS real_mode_data rel_ms=38278.1 boot_ms=38279.9 perf_ms=38294.9 chats=56
+BOOTJS real_mode_data rel_ms=40278.0 boot_ms=40279.2 perf_ms=40294.8 chats=56
+BOOTJS real_mode_data rel_ms=42277.9 boot_ms=42279.4 perf_ms=42294.7 chats=56
+BOOTJS real_mode_data rel_ms=44277.8 boot_ms=44278.9 perf_ms=44294.6 chats=56
+BOOTJS real_mode_data rel_ms=46277.9 boot_ms=46279.1 perf_ms=46294.7 chats=56
+BOOTJS real_mode_data rel_ms=48278.0 boot_ms=48279.5 perf_ms=48294.8 chats=56
+BOOTJS real_mode_data rel_ms=50278.0 boot_ms=50279.1 perf_ms=50294.8 chats=56
+BOOTJS real_mode_data rel_ms=52277.9 boot_ms=52278.9 perf_ms=52294.7 chats=56
+BOOTJS real_mode_data rel_ms=54277.9 boot_ms=54279.3 perf_ms=54294.7 chats=56
+BOOTJS real_mode_data rel_ms=56277.9 boot_ms=56278.8 perf_ms=56294.7 chats=56
+BOOTJS real_mode_data rel_ms=58277.9 boot_ms=58278.9 perf_ms=58294.7 chats=56
+BOOTJS real_mode_data rel_ms=60277.9 boot_ms=60279.4 perf_ms=60294.7 chats=56
+BOOTJS history_loaded rel_ms=5532688.5 boot_ms=5532689.1 perf_ms=5532705.3 peer=1881414194106990593 n=3
+BOOTJS history_loaded rel_ms=5538181.2 boot_ms=5538181.8 perf_ms=5538198.0 peer=1881036365111492617 n=0
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794335981420
+BOOT rust_storage_key_ready boot_ms=6.2 wall_ms=1794335981420
+BOOT rust_browser_state_ready boot_ms=11.4 wall_ms=1794335981420
+BOOT rust_friends_loaded boot_ms=11.7 wall_ms=1794335981420
+BOOT rust_messages_loaded boot_ms=11.9 wall_ms=1794335981420
+BOOT rust_groups_loaded boot_ms=12.2 wall_ms=1794335981420
+BOOT rust_pending_loaded boot_ms=12.4 wall_ms=1794335981420
+BOOT rust_local_state_ready boot_ms=12.6 wall_ms=1794335981420
+BOOT rust_net_started boot_ms=20.8 wall_ms=1794335981420
+BOOT first_net_status state=1 boot_ms=20.8 wall_ms=1794335981420
+BOOT rust_webview2_ready boot_ms=21.5 wall_ms=1794335981420
+BOOT rust_setup_done boot_ms=21.8 wall_ms=1794335981420
+BOOT rust_ws_open boot_ms=23.1 wall_ms=1794335981420
+BOOTJS html_start rel_ms=36.2 boot_ms=43.1 perf_ms=42.1 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=38.8 boot_ms=43.5 perf_ms=44.7 
+BOOT rust_p2p_ready boot_ms=63.5 wall_ms=1794335981420
+BOOTJS window_load rel_ms=100.9 boot_ms=101.8 perf_ms=106.8 
+BOOTJS svelte_messenger_mount rel_ms=111.2 boot_ms=111.7 perf_ms=117.1 
+BOOTJS nex_dialog_scripts_done rel_ms=145.0 boot_ms=145.7 perf_ms=150.9 n=1
+BOOTJS chat_cache_applied rel_ms=153.4 boot_ms=156.7 perf_ms=159.3 n=30 raw=30 real=true
+BOOTJS restore_done rel_ms=166.8 boot_ms=167.4 perf_ms=172.7 restored=true
+BOOTJS core_scripts_done rel_ms=195.1 boot_ms=195.6 perf_ms=201.0 n=36
+BOOTJS ui_render_done rel_ms=204.1 boot_ms=204.5 perf_ms=210.0 
+BOOTJS skeleton_hidden rel_ms=204.2 boot_ms=204.8 perf_ms=210.1 first_frame
+BOOTJS paint_first-paint rel_ms=190.1 boot_ms=206.1 perf_ms=196.0 start=196.0
+BOOTJS paint_first-contentful-paint rel_ms=190.1 boot_ms=206.3 perf_ms=196.0 start=196.0
+BOOTJS ui_first_frame rel_ms=210.8 boot_ms=211.3 perf_ms=216.7 engine=real
+BOOTJS deferred_scripts_done rel_ms=225.0 boot_ms=229.5 perf_ms=230.9 n=2
+BOOTJS auth_config rel_ms=232.7 boot_ms=233.5 perf_ms=238.6 has_invite=true uid=1881414276888920066 state=2
+BOOTJS real_mode_data rel_ms=427.2 boot_ms=427.9 perf_ms=433.1 chats=31
+BOOTJS real_mode_data rel_ms=483.8 boot_ms=484.7 perf_ms=489.7 chats=56
+BOOTJS real_mode_keep_cached rel_ms=524.5 boot_ms=525.2 perf_ms=530.4 ch=real-1881414194106990593
+BOOTJS history_loaded rel_ms=534.4 boot_ms=534.9 perf_ms=540.3 peer=1881414194106990593 n=3
+BOOTJS real_mode_data rel_ms=2235.5 boot_ms=2236.5 perf_ms=2241.4 chats=56
+BOOTJS real_mode_data rel_ms=3266.2 boot_ms=3266.7 perf_ms=3272.1 chats=56
+BOOTJS real_mode_data rel_ms=4238.5 boot_ms=4239.5 perf_ms=4244.4 chats=56
+BOOTJS real_mode_data rel_ms=6229.8 boot_ms=6231.3 perf_ms=6235.7 chats=56
+BOOTJS real_mode_data rel_ms=8237.5 boot_ms=8238.6 perf_ms=8243.4 chats=56
+BOOTJS real_mode_data rel_ms=8319.9 boot_ms=8320.5 perf_ms=8325.8 chats=56
+BOOTJS real_mode_data rel_ms=10229.3 boot_ms=10230.3 perf_ms=10235.2 chats=56
+BOOTJS boot_watchdog_12s rel_ms=12050.4 boot_ms=12051.8 perf_ms=12056.3 
+BOOTJS real_mode_data rel_ms=12237.6 boot_ms=12238.4 perf_ms=12243.5 chats=56
+BOOTJS real_mode_data rel_ms=14232.6 boot_ms=14233.7 perf_ms=14238.5 chats=56
+BOOTJS real_mode_data rel_ms=16225.0 boot_ms=16226.1 perf_ms=16230.9 chats=56
+BOOTJS real_mode_data rel_ms=18231.7 boot_ms=18233.3 perf_ms=18237.6 chats=56
+BOOTJS real_mode_data rel_ms=20227.8 boot_ms=20228.9 perf_ms=20233.7 chats=56
+BOOTJS real_mode_data rel_ms=22232.4 boot_ms=22233.4 perf_ms=22238.3 chats=56
+BOOTJS real_mode_data rel_ms=24237.7 boot_ms=24239.2 perf_ms=24243.6 chats=56
+BOOTJS real_mode_data rel_ms=26230.5 boot_ms=26231.5 perf_ms=26236.4 chats=56
+BOOTJS real_mode_data rel_ms=28231.6 boot_ms=28232.6 perf_ms=28237.5 chats=56
+BOOTJS real_mode_data rel_ms=30239.9 boot_ms=30241.3 perf_ms=30245.8 chats=56
+BOOTJS real_mode_data rel_ms=32238.7 boot_ms=32239.6 perf_ms=32244.6 chats=56
+BOOTJS real_mode_data rel_ms=34235.4 boot_ms=34236.6 perf_ms=34241.3 chats=56
+BOOTJS real_mode_data rel_ms=36229.5 boot_ms=36230.9 perf_ms=36235.4 chats=56
+BOOTJS real_mode_data rel_ms=38225.1 boot_ms=38226.2 perf_ms=38231.0 chats=56
+BOOTJS real_mode_data rel_ms=40225.5 boot_ms=40226.5 perf_ms=40231.4 chats=56
+BOOTJS real_mode_data rel_ms=42232.5 boot_ms=42234.1 perf_ms=42238.4 chats=56
+BOOTJS real_mode_data rel_ms=44226.4 boot_ms=44227.5 perf_ms=44232.3 chats=56
+BOOTJS real_mode_data rel_ms=46232.5 boot_ms=46233.6 perf_ms=46238.4 chats=56
+BOOTJS real_mode_data rel_ms=48225.5 boot_ms=48227.0 perf_ms=48231.4 chats=56
+BOOTJS real_mode_data rel_ms=50234.5 boot_ms=50235.6 perf_ms=50240.4 chats=56
+BOOTJS real_mode_data rel_ms=52228.8 boot_ms=52229.8 perf_ms=52234.7 chats=56
+BOOTJS real_mode_data rel_ms=54238.4 boot_ms=54239.9 perf_ms=54244.3 chats=56
+BOOTJS real_mode_data rel_ms=56236.0 boot_ms=56237.0 perf_ms=56241.9 chats=56
+BOOTJS real_mode_data rel_ms=58232.5 boot_ms=58233.5 perf_ms=58238.4 chats=56
+BOOTJS real_mode_data rel_ms=60228.4 boot_ms=60230.1 perf_ms=60234.3 chats=56
+BOOTJS history_loaded rel_ms=2936882.7 boot_ms=2936883.4 perf_ms=2936888.6 peer=1881032803885252611 n=0
+BOOTJS history_loaded rel_ms=2968081.6 boot_ms=2968082.3 perf_ms=2968087.5 peer=1881033301661057032 n=0
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794414742883
+BOOT rust_storage_key_ready boot_ms=5.7 wall_ms=1794414742883
+BOOT rust_browser_state_ready boot_ms=11.2 wall_ms=1794414742883
+BOOT rust_friends_loaded boot_ms=11.5 wall_ms=1794414742883
+BOOT rust_messages_loaded boot_ms=11.7 wall_ms=1794414742883
+BOOT rust_groups_loaded boot_ms=12.0 wall_ms=1794414742883
+BOOT rust_pending_loaded boot_ms=12.2 wall_ms=1794414742883
+BOOT rust_local_state_ready boot_ms=12.4 wall_ms=1794414742883
+BOOT first_net_status state=1 boot_ms=20.9 wall_ms=1794414742883
+BOOT rust_net_started boot_ms=20.9 wall_ms=1794414742883
+BOOT rust_webview2_ready boot_ms=21.7 wall_ms=1794414742883
+BOOT rust_setup_done boot_ms=22.0 wall_ms=1794414742883
+BOOTJS html_start rel_ms=39.4 boot_ms=45.2 perf_ms=45.6 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=42.1 boot_ms=47.9 perf_ms=48.3 
+BOOTJS window_load rel_ms=46.7 boot_ms=48.2 perf_ms=52.9 
+BOOT rust_p2p_ready boot_ms=56.3 wall_ms=1794414742883
+BOOTJS svelte_messenger_mount rel_ms=119.4 boot_ms=120.2 perf_ms=125.6 
+BOOTJS nex_dialog_scripts_done rel_ms=147.5 boot_ms=148.1 perf_ms=153.7 n=1
+BOOTJS chat_cache_applied rel_ms=158.5 boot_ms=160.7 perf_ms=164.7 n=30 raw=30 real=true
+BOOTJS restore_done rel_ms=165.5 boot_ms=166.6 perf_ms=171.7 restored=true
+BOOTJS core_scripts_done rel_ms=188.0 boot_ms=188.6 perf_ms=194.2 n=36
+BOOTJS ui_render_done rel_ms=216.9 boot_ms=217.7 perf_ms=223.1 
+BOOTJS skeleton_hidden rel_ms=217.3 boot_ms=218.0 perf_ms=223.5 first_frame
+BOOTJS paint_first-paint rel_ms=213.8 boot_ms=219.7 perf_ms=220.0 start=220.0
+BOOTJS paint_first-contentful-paint rel_ms=213.8 boot_ms=220.1 perf_ms=220.0 start=220.0
+BOOTJS ui_first_frame rel_ms=220.7 boot_ms=221.2 perf_ms=226.9 engine=real
+BOOTJS deferred_scripts_done rel_ms=233.9 boot_ms=236.6 perf_ms=240.1 n=2
+BOOTJS auth_config rel_ms=239.4 boot_ms=240.9 perf_ms=245.6 has_invite=true uid=0 state=1
+BOOTJS real_mode_data rel_ms=437.3 boot_ms=437.9 perf_ms=443.5 chats=31
+BOOTJS real_mode_data rel_ms=492.5 boot_ms=493.3 perf_ms=498.7 chats=57
+BOOTJS real_mode_keep_cached rel_ms=539.3 boot_ms=540.2 perf_ms=545.5 ch=real-1881034828073140246
+BOOTJS history_loaded rel_ms=553.4 boot_ms=554.1 perf_ms=559.6 peer=1881034828073140246 n=0
+BOOTJS real_mode_data rel_ms=2234.8 boot_ms=2235.7 perf_ms=2241.0 chats=57
+BOOTJS real_mode_data rel_ms=3272.5 boot_ms=3273.1 perf_ms=3278.7 chats=57
+BOOTJS real_mode_data rel_ms=4234.9 boot_ms=4235.9 perf_ms=4241.1 chats=57
+BOOTJS real_mode_data rel_ms=6234.9 boot_ms=6236.2 perf_ms=6241.1 chats=57
+BOOTJS real_mode_data rel_ms=8235.1 boot_ms=8236.2 perf_ms=8241.3 chats=57
+BOOTJS real_mode_data rel_ms=8350.0 boot_ms=8350.8 perf_ms=8356.2 chats=57
+BOOTJS real_mode_data rel_ms=10233.5 boot_ms=10234.8 perf_ms=10239.7 chats=57
+BOOTJS boot_watchdog_12s rel_ms=12041.5 boot_ms=12043.0 perf_ms=12047.7 
+BOOTJS real_mode_data rel_ms=12235.0 boot_ms=12235.8 perf_ms=12241.2 chats=57
+BOOTJS real_mode_data rel_ms=14234.9 boot_ms=14236.0 perf_ms=14241.1 chats=57
+BOOTJS real_mode_data rel_ms=16235.0 boot_ms=16236.2 perf_ms=16241.2 chats=57
+BOOTJS real_mode_data rel_ms=18234.9 boot_ms=18236.4 perf_ms=18241.1 chats=57
+BOOTJS real_mode_data rel_ms=20234.2 boot_ms=20235.2 perf_ms=20240.4 chats=57
+BOOTJS real_mode_data rel_ms=22247.2 boot_ms=22248.3 perf_ms=22253.4 chats=57
+BOOTJS real_mode_data rel_ms=24238.4 boot_ms=24239.9 perf_ms=24244.6 chats=57
+BOOTJS real_mode_data rel_ms=26233.7 boot_ms=26234.7 perf_ms=26239.9 chats=57
+BOOTJS real_mode_data rel_ms=28241.4 boot_ms=28242.6 perf_ms=28247.6 chats=57
+BOOTJS real_mode_data rel_ms=30246.2 boot_ms=30248.3 perf_ms=30252.4 chats=57
+BOOTJS real_mode_data rel_ms=32234.1 boot_ms=32235.4 perf_ms=32240.3 chats=57
+BOOTJS real_mode_data rel_ms=34241.8 boot_ms=34242.9 perf_ms=34248.0 chats=57
+BOOTJS real_mode_data rel_ms=36234.2 boot_ms=36235.7 perf_ms=36240.4 chats=57
+BOOTJS real_mode_data rel_ms=38247.2 boot_ms=38248.3 perf_ms=38253.4 chats=57
+BOOTJS real_mode_data rel_ms=40238.5 boot_ms=40240.3 perf_ms=40244.7 chats=57
+BOOTJS real_mode_data rel_ms=42247.2 boot_ms=42248.7 perf_ms=42253.4 chats=57
+BOOTJS real_mode_data rel_ms=44243.0 boot_ms=44244.0 perf_ms=44249.2 chats=57
+BOOTJS real_mode_data rel_ms=46239.3 boot_ms=46240.4 perf_ms=46245.5 chats=57
+BOOTJS real_mode_data rel_ms=48233.3 boot_ms=48234.8 perf_ms=48239.5 chats=57
+BOOTJS real_mode_data rel_ms=50245.2 boot_ms=50246.3 perf_ms=50251.4 chats=57
+BOOTJS real_mode_data rel_ms=52237.2 boot_ms=52238.3 perf_ms=52243.4 chats=57
+BOOTJS real_mode_data rel_ms=54245.5 boot_ms=54247.1 perf_ms=54251.7 chats=57
+BOOTJS real_mode_data rel_ms=56234.6 boot_ms=56235.9 perf_ms=56240.8 chats=57
+BOOTJS real_mode_data rel_ms=58248.9 boot_ms=58250.0 perf_ms=58255.1 chats=57
+BOOTJS real_mode_data rel_ms=60239.3 boot_ms=60240.8 perf_ms=60245.5 chats=57
+BOOTJS history_loaded rel_ms=14125402.6 boot_ms=14125403.4 perf_ms=14125408.8 peer=1881036041402449925 n=0
+BOOTJS history_loaded rel_ms=14125706.5 boot_ms=14125707.0 perf_ms=14125712.7 peer=1881414276888920066 n=0
+BOOTJS history_loaded rel_ms=14126223.8 boot_ms=14126224.4 perf_ms=14126230.0 peer=1881036037987237892 n=0
+BOOTJS history_loaded rel_ms=14126441.8 boot_ms=14126442.3 perf_ms=14126448.0 peer=1881035698599886851 n=0
+BOOTJS history_loaded rel_ms=14126602.0 boot_ms=14126602.6 perf_ms=14126608.2 peer=1881035691871174657 n=0
+BOOTJS history_loaded rel_ms=14126767.5 boot_ms=14126768.2 perf_ms=14126773.7 peer=1880937173918679041 n=0
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1794665403515
+BOOT rust_storage_key_ready boot_ms=7.2 wall_ms=1794665403515
+BOOT rust_browser_state_ready boot_ms=14.9 wall_ms=1794665403515
+BOOT rust_friends_loaded boot_ms=15.2 wall_ms=1794665403515
+BOOT rust_messages_loaded boot_ms=15.5 wall_ms=1794665403515
+BOOT rust_groups_loaded boot_ms=15.9 wall_ms=1794665403515
+BOOT rust_pending_loaded boot_ms=16.4 wall_ms=1794665403515
+BOOT rust_local_state_ready boot_ms=16.7 wall_ms=1794665403515
+BOOT first_net_status state=1 boot_ms=25.5 wall_ms=1794665403515
+BOOT rust_net_started boot_ms=25.8 wall_ms=1794665403515
+BOOT rust_webview2_ready boot_ms=26.3 wall_ms=1794665403515
+BOOT rust_setup_done boot_ms=26.6 wall_ms=1794665403515
+BOOTJS html_start rel_ms=56.5 boot_ms=64.1 perf_ms=65.2 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=59.2 boot_ms=64.6 perf_ms=67.9 
+BOOT rust_p2p_ready boot_ms=87.1 wall_ms=1794665403515
+BOOTJS window_load rel_ms=124.5 boot_ms=126.3 perf_ms=133.2 
+BOOTJS svelte_messenger_mount rel_ms=139.4 boot_ms=140.8 perf_ms=148.1 
+BOOTJS nex_dialog_scripts_done rel_ms=204.7 boot_ms=205.5 perf_ms=213.4 n=1
+BOOTJS chat_cache_applied rel_ms=221.0 boot_ms=221.3 perf_ms=229.7 n=30 raw=30 real=true
+BOOTJS restore_done rel_ms=229.8 boot_ms=230.5 perf_ms=238.5 restored=true
+BOOTJS core_scripts_done rel_ms=253.2 boot_ms=253.5 perf_ms=261.9 n=36
+BOOTJS paint_first-paint rel_ms=215.3 boot_ms=254.0 perf_ms=224.0 start=224.0
+BOOTJS paint_first-contentful-paint rel_ms=215.3 boot_ms=254.4 perf_ms=224.0 start=224.0
+BOOTJS ui_render_done rel_ms=266.3 boot_ms=268.5 perf_ms=275.0 
+BOOTJS skeleton_hidden rel_ms=266.5 boot_ms=269.4 perf_ms=275.2 first_frame
+BOOTJS ui_first_frame rel_ms=294.0 boot_ms=294.7 perf_ms=302.7 engine=real
+BOOTJS deferred_scripts_done rel_ms=339.6 boot_ms=343.7 perf_ms=348.3 n=2
+BOOTJS auth_config rel_ms=364.3 boot_ms=364.8 perf_ms=373.0 has_invite=true uid=0 state=1
+BOOTJS real_mode_data rel_ms=540.2 boot_ms=541.4 perf_ms=548.9 chats=31
+BOOTJS real_mode_data rel_ms=602.9 boot_ms=603.4 perf_ms=611.6 chats=57
+BOOTJS real_mode_keep_cached rel_ms=653.3 boot_ms=654.1 perf_ms=662.0 ch=real-1881414276888920066
+BOOTJS history_loaded rel_ms=668.1 boot_ms=668.3 perf_ms=676.8 peer=1881414276888920066 n=0
+BOOTJS real_mode_data rel_ms=2338.8 boot_ms=2339.3 perf_ms=2347.5 chats=57
+BOOTJS real_mode_data rel_ms=3379.9 boot_ms=3380.6 perf_ms=3388.6 chats=57
+BOOTJS real_mode_data rel_ms=4339.7 boot_ms=4340.6 perf_ms=4348.4 chats=57
+BOOTJS real_mode_data rel_ms=6340.3 boot_ms=6341.3 perf_ms=6349.0 chats=57
+BOOTJS real_mode_data rel_ms=8340.3 boot_ms=8340.9 perf_ms=8349.0 chats=57
+BOOTJS real_mode_data rel_ms=8421.2 boot_ms=8421.4 perf_ms=8429.9 chats=57
+BOOTJS real_mode_data rel_ms=10338.1 boot_ms=10340.4 perf_ms=10346.8 chats=57
+BOOTJS boot_watchdog_12s rel_ms=12064.2 boot_ms=12065.3 perf_ms=12072.9 
+BOOTJS real_mode_data rel_ms=12340.8 boot_ms=12341.5 perf_ms=12349.5 chats=57
+BOOTJS real_mode_data rel_ms=14352.5 boot_ms=14353.1 perf_ms=14361.2 chats=57
+BOOTJS real_mode_data rel_ms=16338.3 boot_ms=16338.9 perf_ms=16347.0 chats=57
+BOOTJS real_mode_data rel_ms=18344.5 boot_ms=18345.5 perf_ms=18353.2 chats=57
+BOOTJS real_mode_data rel_ms=20353.3 boot_ms=20354.0 perf_ms=20362.0 chats=57
+BOOTJS real_mode_data rel_ms=22351.9 boot_ms=22352.5 perf_ms=22360.6 chats=57
+BOOTJS real_mode_data rel_ms=24342.0 boot_ms=24343.2 perf_ms=24350.7 chats=57
+BOOTJS real_mode_data rel_ms=26352.8 boot_ms=26353.5 perf_ms=26361.5 chats=57
+BOOTJS real_mode_data rel_ms=28338.4 boot_ms=28338.9 perf_ms=28347.1 chats=57
+BOOTJS real_mode_data rel_ms=30352.4 boot_ms=30353.5 perf_ms=30361.1 chats=57
+BOOTJS real_mode_data rel_ms=32344.2 boot_ms=32345.0 perf_ms=32352.9 chats=57
+BOOTJS real_mode_data rel_ms=34338.6 boot_ms=34339.2 perf_ms=34347.3 chats=57
+BOOTJS real_mode_data rel_ms=36350.4 boot_ms=36352.2 perf_ms=36359.1 chats=57
+BOOTJS real_mode_data rel_ms=38340.3 boot_ms=38340.9 perf_ms=38349.0 chats=57
+BOOTJS real_mode_data rel_ms=40343.5 boot_ms=40343.9 perf_ms=40352.2 chats=57
+BOOTJS real_mode_data rel_ms=42343.6 boot_ms=42344.7 perf_ms=42352.3 chats=57
+BOOTJS real_mode_data rel_ms=44351.5 boot_ms=44352.3 perf_ms=44360.2 chats=57
+BOOTJS real_mode_data rel_ms=46345.6 boot_ms=46346.2 perf_ms=46354.3 chats=57
+BOOTJS real_mode_data rel_ms=48351.2 boot_ms=48352.5 perf_ms=48359.9 chats=57
+BOOTJS real_mode_data rel_ms=50350.3 boot_ms=50351.0 perf_ms=50359.0 chats=57
+BOOTJS real_mode_data rel_ms=52344.3 boot_ms=52344.9 perf_ms=52353.0 chats=57
+BOOTJS real_mode_data rel_ms=54352.7 boot_ms=54353.9 perf_ms=54361.4 chats=57
+BOOTJS real_mode_data rel_ms=56350.4 boot_ms=56351.0 perf_ms=56359.1 chats=57
+BOOTJS real_mode_data rel_ms=58346.4 boot_ms=58347.1 perf_ms=58355.1 chats=57
+BOOTJS real_mode_data rel_ms=60342.8 boot_ms=60344.0 perf_ms=60351.5 chats=57
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1795912599293
+BOOT web_first_webview_mode boot_ms=0.3 wall_ms=1795912599293
+BOOT web_first_webview_created boot_ms=219.0 wall_ms=1795912599293
+BOOT rust_storage_key_ready boot_ms=224.1 wall_ms=1795912599293
+BOOT rust_browser_state_ready boot_ms=225.7 wall_ms=1795912599293
+BOOT rust_friends_loaded boot_ms=226.3 wall_ms=1795912599293
+BOOT rust_messages_loaded boot_ms=226.7 wall_ms=1795912599293
+BOOT rust_groups_loaded boot_ms=227.1 wall_ms=1795912599293
+BOOT rust_pending_loaded boot_ms=227.5 wall_ms=1795912599293
+BOOT rust_local_state_ready boot_ms=227.7 wall_ms=1795912599293
+BOOT rust_net_started boot_ms=230.1 wall_ms=1795912599293
+BOOT first_net_status state=1 boot_ms=230.1 wall_ms=1795912599293
+BOOT rust_webview2_ready boot_ms=231.3 wall_ms=1795912599293
+BOOT tray_created boot_ms=239.9 wall_ms=1795912599293
+BOOT rust_setup_done boot_ms=240.2 wall_ms=1795912599293
+BOOTJS html_start rel_ms=263.8 boot_ms=270.9 perf_ms=61.0 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=265.9 boot_ms=271.9 perf_ms=63.1 
+BOOTJS window_load rel_ms=326.7 boot_ms=327.4 perf_ms=123.9 
+BOOTJS svelte_messenger_mount rel_ms=338.2 boot_ms=338.8 perf_ms=135.4 
+BOOT rust_p2p_ready boot_ms=409.4 wall_ms=1795912599293
+BOOTJS nex_dialog_scripts_done rel_ms=440.6 boot_ms=441.6 perf_ms=237.8 n=1
+BOOTJS chat_cache_applied rel_ms=454.8 boot_ms=459.9 perf_ms=252.0 n=0 raw=0 real=true
+BOOTJS paint_first-paint rel_ms=450.8 boot_ms=460.4 perf_ms=248.0 start=248.0
+BOOTJS paint_first-contentful-paint rel_ms=450.8 boot_ms=460.8 perf_ms=248.0 start=248.0
+BOOTJS restore_done rel_ms=467.5 boot_ms=468.7 perf_ms=264.7 restored=true
+BOOTJS core_scripts_done rel_ms=496.2 boot_ms=497.1 perf_ms=293.4 n=36
+BOOTJS ui_render_done rel_ms=769.5 boot_ms=770.5 perf_ms=566.7 
+BOOTJS skeleton_hidden rel_ms=770.0 boot_ms=772.1 perf_ms=567.2 first_frame
+BOOTJS ui_first_frame rel_ms=968.6 boot_ms=969.4 perf_ms=765.8 engine=real
+BOOTJS deferred_scripts_done rel_ms=978.6 boot_ms=980.6 perf_ms=775.8 n=2
+BOOTJS auth_config rel_ms=985.3 boot_ms=986.3 perf_ms=782.5 has_invite=true uid=0 state=1
+BOOTJS real_mode_data rel_ms=1185.5 boot_ms=1186.6 perf_ms=982.7 chats=1
+BOOTJS real_mode_data rel_ms=2978.3 boot_ms=2979.2 perf_ms=2775.5 chats=1
+BOOTJS real_mode_data rel_ms=4978.4 boot_ms=4979.1 perf_ms=4775.6 chats=1
+BOOTJS real_mode_data rel_ms=6979.4 boot_ms=6980.8 perf_ms=6776.6 chats=1
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1795912607314
+BOOT web_first_webview_mode boot_ms=0.3 wall_ms=1795912607314
+BOOT rust_setup_enter boot_ms=0.0 wall_ms=1795912609674
+BOOT web_first_webview_mode boot_ms=0.3 wall_ms=1795912609674
+BOOT web_first_webview_created boot_ms=223.1 wall_ms=1795912609674
+BOOT rust_storage_key_ready boot_ms=228.8 wall_ms=1795912609674
+BOOT rust_browser_state_ready boot_ms=230.3 wall_ms=1795912609674
+BOOT rust_friends_loaded boot_ms=230.9 wall_ms=1795912609674
+BOOT rust_messages_loaded boot_ms=231.2 wall_ms=1795912609674
+BOOT rust_groups_loaded boot_ms=231.7 wall_ms=1795912609674
+BOOT rust_pending_loaded boot_ms=232.1 wall_ms=1795912609674
+BOOT rust_local_state_ready boot_ms=232.3 wall_ms=1795912609674
+BOOT rust_net_started boot_ms=233.3 wall_ms=1795912609674
+BOOT first_net_status state=1 boot_ms=233.3 wall_ms=1795912609674
+BOOT rust_webview2_ready boot_ms=234.8 wall_ms=1795912609674
+BOOT tray_created boot_ms=244.2 wall_ms=1795912609674
+BOOT rust_setup_done boot_ms=244.5 wall_ms=1795912609674
+BOOTJS html_start rel_ms=257.9 boot_ms=263.6 perf_ms=53.4 href=http://tauri.localhost/
+BOOTJS dom_content_loaded rel_ms=260.4 boot_ms=264.9 perf_ms=55.9 
+BOOTJS window_load rel_ms=320.4 boot_ms=320.9 perf_ms=115.9 
+BOOTJS svelte_messenger_mount rel_ms=337.0 boot_ms=337.5 perf_ms=132.5 
+BOOTJS nex_dialog_scripts_done rel_ms=370.3 boot_ms=370.8 perf_ms=165.8 n=1
+BOOTJS paint_first-paint rel_ms=352.5 boot_ms=377.6 perf_ms=148.0 start=148.0
+BOOTJS paint_first-contentful-paint rel_ms=352.5 boot_ms=379.8 perf_ms=148.0 start=148.0
+BOOTJS chat_cache_applied rel_ms=377.4 boot_ms=382.0 perf_ms=172.9 n=0 raw=0 real=true
+BOOTJS restore_done rel_ms=390.0 boot_ms=390.6 perf_ms=185.5 restored=true
+BOOTJS core_scripts_done rel_ms=409.0 boot_ms=409.6 perf_ms=204.5 n=36
+BOOTJS ui_render_done rel_ms=415.6 boot_ms=416.1 perf_ms=211.1 
+BOOTJS skeleton_hidden rel_ms=415.8 boot_ms=416.5 perf_ms=211.3 first_frame
+BOOTJS ui_first_frame rel_ms=420.9 boot_ms=421.5 perf_ms=216.4 engine=real
+BOOTJS deferred_scripts_done rel_ms=433.3 boot_ms=438.0 perf_ms=228.8 n=2
+BOOTJS auth_config rel_ms=439.7 boot_ms=441.4 perf_ms=235.2 has_invite=true uid=0 state=1
+BOOTJS real_mode_data rel_ms=634.4 boot_ms=635.4 perf_ms=429.9 chats=1
+BOOT rust_p2p_ready boot_ms=1409.3 wall_ms=1795912609674
+BOOTJS real_mode_data rel_ms=2432.4 boot_ms=2433.2 perf_ms=2227.9 chats=1
+BOOTJS real_mode_data rel_ms=4432.9 boot_ms=4433.7 perf_ms=4228.4 chats=1
+BOOTJS real_mode_data rel_ms=6434.9 boot_ms=6436.1 perf_ms=6230.4 chats=1
+BOOTJS real_mode_data rel_ms=8432.5 boot_ms=8433.3 perf_ms=8228.0 chats=1
+BOOT rust_ws_open boot_ms=9318.5 wall_ms=1795912609674
+BOOTJS real_mode_data rel_ms=9469.2 boot_ms=9470.1 perf_ms=9264.7 chats=1
+BOOTJS history_loaded rel_ms=10186.4 boot_ms=10186.9 perf_ms=9981.9 peer=1881724446833639425 n=6
+BOOTJS real_mode_data rel_ms=10440.8 boot_ms=10441.6 perf_ms=10236.3 chats=5
+BOOTJS first_real_chat_render rel_ms=10458.3 boot_ms=10459.1 perf_ms=10253.8 ch=real-1881724446833639425
+BOOTJS boot_watchdog_12s rel_ms=12264.7 boot_ms=12266.1 perf_ms=12060.2 
+BOOTJS real_mode_data rel_ms=12435.6 boot_ms=12436.5 perf_ms=12231.1 chats=5
+BOOTJS real_mode_data rel_ms=14441.9 boot_ms=14443.0 perf_ms=14237.4 chats=5
+BOOTJS real_mode_data rel_ms=16446.0 boot_ms=16447.2 perf_ms=16241.5 chats=5
+BOOTJS real_mode_data rel_ms=18435.3 boot_ms=18436.5 perf_ms=18230.8 chats=5
+BOOTJS real_mode_data rel_ms=20444.0 boot_ms=20444.9 perf_ms=20239.5 chats=5
+BOOTJS real_mode_data rel_ms=22443.9 boot_ms=22445.0 perf_ms=22239.4 chats=5
+BOOTJS real_mode_data rel_ms=24432.7 boot_ms=24434.0 perf_ms=24228.2 chats=5
+BOOTJS real_mode_data rel_ms=26437.4 boot_ms=26438.2 perf_ms=26232.9 chats=5
+BOOTJS real_mode_data rel_ms=28441.8 boot_ms=28442.8 perf_ms=28237.3 chats=5
+BOOTJS real_mode_data rel_ms=30445.8 boot_ms=30447.1 perf_ms=30241.3 chats=5
+BOOTJS real_mode_data rel_ms=32440.7 boot_ms=32441.7 perf_ms=32236.2 chats=5
+BOOTJS real_mode_data rel_ms=34447.7 boot_ms=34448.7 perf_ms=34243.2 chats=5
+BOOTJS real_mode_data rel_ms=36437.5 boot_ms=36438.8 perf_ms=36233.0 chats=5
+BOOTJS real_mode_data rel_ms=38437.9 boot_ms=38439.0 perf_ms=38233.4 chats=5
+BOOTJS real_mode_data rel_ms=40445.5 boot_ms=40446.4 perf_ms=40241.0 chats=5
+BOOTJS real_mode_data rel_ms=42438.0 boot_ms=42439.5 perf_ms=42233.5 chats=5
+BOOTJS real_mode_data rel_ms=44439.3 boot_ms=44440.3 perf_ms=44234.8 chats=5
+BOOTJS real_mode_data rel_ms=46446.2 boot_ms=46447.6 perf_ms=46241.7 chats=5
+BOOTJS real_mode_data rel_ms=48437.6 boot_ms=48438.9 perf_ms=48233.1 chats=5
+BOOTJS real_mode_data rel_ms=50436.8 boot_ms=50437.7 perf_ms=50232.3 chats=5
+BOOTJS real_mode_data rel_ms=52437.7 boot_ms=52438.7 perf_ms=52233.2 chats=5
+BOOTJS real_mode_data rel_ms=54433.7 boot_ms=54434.9 perf_ms=54229.2 chats=5
+BOOTJS real_mode_data rel_ms=56447.7 boot_ms=56448.5 perf_ms=56243.2 chats=5
+BOOTJS real_mode_data rel_ms=58435.8 boot_ms=58436.7 perf_ms=58231.3 chats=5
+BOOTJS real_mode_data rel_ms=60434.8 boot_ms=60436.5 perf_ms=60230.3 chats=5
